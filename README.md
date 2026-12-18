@@ -29,7 +29,7 @@ SENTINEL is an offline-first ESP32-S3 smart lock and security system hosting a l
 | **Green LED** | GPIO 46 | `220–330 Ω` resistor to GND |
 
 ## Links & Report
-* **Full Project Report (PDF):** [Open Report](SENTINAL-CEA ICT Project-Complete.)
+* **Full Project Report (PDF):** [Open Report](SENTINAL-CEA ICT Project-Complete report.pdf)
 * **Live Showcase Website:** https://sentinel-netlify-site.netlify.app/
 ```[cite: 42, 43, 53, 54, 78, 80]
 
